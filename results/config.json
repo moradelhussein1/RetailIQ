@@ -1,0 +1,38 @@
+{
+  "best_router_validation": "Random Soft MoE",
+  "best_overall_validation": "Random LR",
+  "selection_metric": "BalancedAccuracy",
+  "thresholds": {
+    "Standalone LR": 0.8250777623780776,
+    "Standalone SVM": 0.7520843431352985,
+    "Random LR": 0.836299442705904,
+    "Random SVM": 0.7258905440233563,
+    "Random Hard MoE": 0.8378651479565267,
+    "Random Soft MoE": 0.7604288862797506,
+    "Specialized LR": 0.8203140890419925,
+    "Specialized SVM": 0.7617341329628035,
+    "Specialized Hard MoE": 0.7915645441653998,
+    "Specialized Soft MoE": 0.7884541665253454
+  },
+  "horizon_days": 90,
+  "sample_size": 50000,
+  "seed": 42,
+  "features": [
+    "Recency",
+    "Tenure",
+    "Orders",
+    "Items",
+    "ProductDiversity",
+    "CategoryDiversity",
+    "BrandDiversity",
+    "Monetary",
+    "AverageOrderValue",
+    "AverageItemValue",
+    "OrdersLast30",
+    "OrdersLast60",
+    "SpendLast30",
+    "SpendLast60",
+    "OrderInterval",
+    "IsRepeatCustomer"
+  ]
+}

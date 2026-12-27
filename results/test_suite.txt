@@ -1,0 +1,14 @@
+test_campaign_holdout_only (test_intelligence.IntelligenceTests.test_campaign_holdout_only) ... ok
+test_campaign_math (test_intelligence.IntelligenceTests.test_campaign_math) ... ok
+test_metadata (test_intelligence.IntelligenceTests.test_metadata) ... ok
+test_segments_and_explanation (test_intelligence.IntelligenceTests.test_segments_and_explanation) ... ok
+test_gate_math (test_project.ProjectTests.test_gate_math) ... ok
+test_independent_experts (test_project.ProjectTests.test_independent_experts) ... ok
+test_prediction_matches_saved_test (test_project.ProjectTests.test_prediction_matches_saved_test) ... ok
+test_snapshot_unique (test_project.ProjectTests.test_snapshot_unique) ... ok
+test_split_manifest (test_project.ProjectTests.test_split_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.209s
+
+OK

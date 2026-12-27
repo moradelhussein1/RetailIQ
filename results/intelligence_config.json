@@ -1,0 +1,32 @@
+{
+  "selected_algorithm": "K-means",
+  "selected_configurations": [
+    {
+      "Algorithm": "K-means",
+      "K": 5,
+      "ValidationSilhouette": 0.3611247685106573,
+      "ValidationMinShare": 0.06333333333333334,
+      "Eligible": true,
+      "ValidationDaviesBouldin": 0.9612171883096388,
+      "ValidationCalinskiHarabasz": 1702.849983983115,
+      "TrainingBIC": null,
+      "TrainSeconds": 0.33308866600009424
+    },
+    {
+      "Algorithm": "GMM",
+      "K": 2,
+      "ValidationSilhouette": 0.35528453330378695,
+      "ValidationMinShare": 0.26066666666666666,
+      "Eligible": true,
+      "ValidationDaviesBouldin": 1.245328529413253,
+      "ValidationCalinskiHarabasz": 1323.4371539075719,
+      "TrainingBIC": 4779.531351921692,
+      "TrainSeconds": 0.47709597499999745
+    }
+  ],
+  "permutation_baseline_auc": 0.6304273504273504,
+  "permutation_rows": 1200,
+  "campaign_model": "Random Soft MoE",
+  "campaign_threshold": 0.7604288862797506,
+  "campaign_customers": 10000
+}

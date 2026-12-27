@@ -1,0 +1,40 @@
+SPLITS [('expert_pool', 30000, np.float64(0.8031)), ('calibration', 3000, np.float64(0.803)), ('router', 4000, np.float64(0.803)), ('validation', 3000, np.float64(0.803)), ('test', 10000, np.float64(0.803))]
+     Design Expert  Customers  InactiveRate  MeanOrders  MeanTenure  MeanRecency
+     Random     LR      15000      0.803067    1.505467   45.658905    39.966547
+     Random    SVM      15000      0.803067    1.488800   45.850654    40.199496
+Specialized     LR      15000      0.827667    1.000000   24.759129    24.759129
+Specialized    SVM      15000      0.778467    1.994267   66.750431    55.406914
+FIT Standalone LR {'Model': 'Standalone LR', 'TrainAndDevSeconds': 0.15, 'TrainingCustomers': 30000}
+FIT Standalone SVM {'Model': 'Standalone SVM', 'TrainAndDevSeconds': 47.919, 'TrainingCustomers': 30000}
+FIT Random LR {'Model': 'Random LR', 'TrainAndDevSeconds': 0.083, 'TrainingCustomers': 15000}
+FIT Random SVM {'Model': 'Random SVM', 'TrainAndDevSeconds': 13.254, 'TrainingCustomers': 15000}
+GATE Random SVM winner fraction 0.4575 SVM routed fraction 0.4493333333333333
+FIT Specialized LR {'Model': 'Specialized LR', 'TrainAndDevSeconds': 0.048, 'TrainingCustomers': 15000}
+FIT Specialized SVM {'Model': 'Specialized SVM', 'TrainAndDevSeconds': 11.614, 'TrainingCustomers': 15000}
+GATE Specialized SVM winner fraction 0.7235 SVM routed fraction 0.806
+VALIDATION
+                Model  BalancedAccuracy  ROC_AUC  ActiveF1       F1
+           Random LR          0.610938 0.642648  0.381788 0.730189
+     Random Soft MoE          0.610587 0.641981  0.376524 0.825512
+Specialized Hard MoE          0.610553 0.637761  0.377193 0.816062
+      Standalone SVM          0.609978 0.634696  0.376623 0.812744
+Specialized Soft MoE          0.609199 0.640706  0.373920 0.831394
+          Random SVM          0.609086 0.634341  0.374233 0.826235
+     Random Hard MoE          0.608350 0.646458  0.379476 0.718818
+     Specialized SVM          0.604109 0.636319  0.364548 0.841799
+       Standalone LR          0.604000 0.638771  0.372236 0.766240
+      Specialized LR          0.573995 0.578376  0.346253 0.688807
+FROZEN Random Soft MoE Random LR
+TEST
+                Model  BalancedAccuracy  ROC_AUC  ActiveF1       F1
+       Standalone LR          0.613681 0.656346  0.383587 0.768585
+      Standalone SVM          0.612707 0.653688  0.380397 0.813248
+           Random LR          0.618746 0.657707  0.390000 0.725942
+          Random SVM          0.606417 0.654744  0.370623 0.822587
+     Random Hard MoE          0.620550 0.658278  0.391898 0.715868
+     Random Soft MoE          0.606297 0.660056  0.370488 0.822187
+      Specialized LR          0.576905 0.587169  0.350182 0.679361
+     Specialized SVM          0.602930 0.651379  0.362679 0.841316
+Specialized Hard MoE          0.607901 0.650254  0.373221 0.818240
+Specialized Soft MoE          0.608315 0.655072  0.372714 0.829922
+COMPLETE

@@ -1,0 +1,7 @@
+Model,TrainAndDevSeconds,TrainingCustomers
+Standalone LR,0.15,30000
+Standalone SVM,47.919,30000
+Random LR,0.083,15000
+Random SVM,13.254,15000
+Specialized LR,0.048,15000
+Specialized SVM,11.614,15000

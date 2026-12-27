@@ -1,0 +1,62 @@
+{
+  "raw_rows": 2633521,
+  "raw_missing_user_id": 2069352,
+  "exact_duplicate_rows": 675,
+  "clean_rows": 511235,
+  "unique_customers": 222139,
+  "first_date": "2020-04-01 03:56:46+00:00",
+  "last_date": "2020-11-21 10:10:30+00:00",
+  "inactivity_30_days": {
+    "customers": 83934,
+    "inactive": 74140,
+    "rate": 0.883313079324231
+  },
+  "inactivity_60_days": {
+    "customers": 83934,
+    "inactive": 69358,
+    "rate": 0.826339743131508
+  },
+  "inactivity_90_days": {
+    "customers": 83934,
+    "inactive": 67402,
+    "rate": 0.8030357185407582
+  },
+  "snapshot_date": "2020-08-01 00:00:00+00:00",
+  "horizon_days": 90,
+  "features": [
+    "Recency",
+    "Tenure",
+    "Orders",
+    "Items",
+    "ProductDiversity",
+    "CategoryDiversity",
+    "BrandDiversity",
+    "Monetary",
+    "AverageOrderValue",
+    "AverageItemValue",
+    "OrdersLast30",
+    "OrdersLast60",
+    "SpendLast30",
+    "SpendLast60",
+    "OrderInterval",
+    "IsRepeatCustomer"
+  ],
+  "missing_features": {
+    "Recency": 0,
+    "Tenure": 0,
+    "Orders": 0,
+    "Items": 0,
+    "ProductDiversity": 0,
+    "CategoryDiversity": 0,
+    "BrandDiversity": 0,
+    "Monetary": 0,
+    "AverageOrderValue": 0,
+    "AverageItemValue": 0,
+    "OrdersLast30": 0,
+    "OrdersLast60": 0,
+    "SpendLast30": 0,
+    "SpendLast60": 0,
+    "OrderInterval": 62165,
+    "IsRepeatCustomer": 0
+  }
+}

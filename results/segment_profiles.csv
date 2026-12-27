@@ -1,0 +1,8 @@
+Algorithm,Segment,Name,TrainingCustomers,MedianRecency,MeanOrders,MedianMonetary,TestCustomers,TestHistoricalInactiveRate,TestMeanConfidence
+K-means,0,Older / mostly single-order / lower-value,8285,53.28616898148148,1.0464695232347616,25.44,2731,0.857195166605639,
+K-means,1,Recent / frequent / high-value,1720,7.428026620370371,5.348837209302325,1171.3899999999999,584,0.5633561643835616,
+K-means,2,Older / repeat / mid-value,4408,37.58567708333334,2.335526315789474,391.72,1456,0.7135989010989011,
+K-means,3,Recent / mostly single-order / mid-value,7031,6.646574074074074,1.165268098421277,229.12,2298,0.81940818102698,
+K-means,4,Older / mostly single-order / mid-value,8556,58.77954861111111,1.0,286.385,2931,0.83179802115319,
+GMM,0,Older / mostly single-order / lower-value,22347,39.50101851851852,1.0,127.29,7430,0.844414535666218,0.999797437408618
+GMM,1,Recent / repeat / mid-value,7653,21.62519675925926,2.9487782568927217,465.23,2570,0.6832684824902724,1.0

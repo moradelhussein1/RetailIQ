@@ -1,0 +1,11 @@
+K-means 2 0.3497 True
+K-means 3 0.3355 True
+K-means 4 0.3583 True
+K-means 5 0.3611 True
+K-means 6 0.3593 True
+GMM 2 0.3553 True
+GMM 3 0.2385 True
+GMM 4 0.2472 True
+GMM 5 0.2334 True
+GMM 6 0.1999 True
+COMPLETE K-means Random Soft MoE campaign 10000
